@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","14878","Add product to cart","chromium","2026-06-30","passed","2026-06-30","","addtocart.spec.js","",""
+"","9058","Login Test","chromium","2026-06-30","passed","2026-06-30","","login.spec.js","",""
